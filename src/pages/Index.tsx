@@ -72,9 +72,13 @@ const Index = () => {
                 você trouxe mais cor para meus dias. 🌷
               </p>
               <p className="text-lg md:text-xl font-body text-foreground leading-relaxed">
-                E assim como os gatos que você ama,
+                Oi, meu bem. Queria falar como você foi importante para mim desde o dia que nos conhecemos e é até hoje, e vai continuar sendo para sempre.
                 <br />
-                você trouxe leveza e carinho para minha vida. 🐱
+                Não tem um dia que eu não pense em você, não tem um dia que eu não escolha amar e ficar com você. Não existe maior prazer no mundo do que passar qualquer segundo contigo, é a melhor parte do meu dia, sabia? Fiz esse site para eternizar, até porque vai ficar no ar para sempre. Você é especial e merece todo o amor do mundo. Estou tentando fazer isso porque você merece. Eu não vejo a hora do momento em que vamos estar juntos, ter a liberdade de nos vermos sempre, morarmos juntos e dormirmos juntos, fazer tudo, mas sempre ao seu lado, porque tudo ao seu lado é incrível.
+                <br /><br />
+                Quero agradecer por tudo. Apesar das discussões, fique sabendo que você me faz muito feliz e eu espero que esteja te fazendo feliz também, porque sua felicidade é importante. Tudo que eu mais quero é ver esse seu sorriso lindo todos os dias. Seu sorriso ganha o meu dia. Você é a mulher da minha vida e a mulher que escolhi para a minha vida, coloque isso na sua cabeça. Não importa o tempo que passe, é você que eu quero.
+                <br /><br />
+                Saiba que eu admiro muito você. Você é inteligente, linda, divertida, cuidadosa, fofa nos seus momentos, né? Mas, bom, eu poderia passar o texto todo falando das suas qualidades. Eu amo tudo sobre você. Que isso aqui seja eterno e que eu seja eterno na sua mente e no seu coração. Eu te amo, minha princesa! ❤️
               </p>
             </div>
 
