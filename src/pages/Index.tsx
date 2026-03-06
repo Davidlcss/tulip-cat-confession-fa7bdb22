@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState } from "react"; // rebuild trigger
 import { motion, AnimatePresence } from "framer-motion";
 import FloatingHearts from "@/components/FloatingHearts";
 import FallingPetals from "@/components/FallingPetals";
