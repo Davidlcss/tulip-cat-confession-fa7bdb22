@@ -16,46 +16,46 @@ const Index = () => {
       <WalkingCats />
 
       <AnimatePresence mode="wait">
-        {!opened ? (
-          <motion.div
-            key="landing"
-            className="flex flex-col items-center justify-center min-h-screen gap-8 px-4 relative z-20"
-            exit={{ opacity: 0, y: -30 }}
-            transition={{ duration: 0.5 }}
-          >
+        {!opened ?
+        <motion.div
+          key="landing"
+          className="flex flex-col items-center justify-center min-h-screen gap-8 px-4 relative z-20"
+          exit={{ opacity: 0, y: -30 }}
+          transition={{ duration: 0.5 }}>
+          
             <motion.h1
-              className="text-4xl md:text-6xl font-display text-foreground text-center"
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.3 }}
-            >
+            className="text-4xl md:text-6xl font-display text-foreground text-center"
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.3 }}>
+            
               Eu fiz algo especial para você 🌷
             </motion.h1>
             <motion.button
-              className="btn-romantic text-xl"
-              initial={{ opacity: 0, scale: 0.8 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ delay: 0.8, type: "spring" }}
-              onClick={() => setOpened(true)}
-            >
+            className="btn-romantic text-xl"
+            initial={{ opacity: 0, scale: 0.8 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ delay: 0.8, type: "spring" }}
+            onClick={() => setOpened(true)}>
+            
               Abrir ❤️
             </motion.button>
-          </motion.div>
-        ) : (
-          <motion.div
-            key="content"
-            className="relative z-20 flex flex-col items-center gap-12 py-16 px-4 max-w-2xl mx-auto"
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
-          >
+          </motion.div> :
+
+        <motion.div
+          key="content"
+          className="relative z-20 flex flex-col items-center gap-12 py-16 px-4 max-w-2xl mx-auto"
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}>
+          
             {/* Photo */}
             <div className="romantic-card p-3 w-64 h-64 md:w-80 md:h-80 flex items-center justify-center overflow-hidden">
               <img
-                src="/placeholder.svg"
-                alt="Nossa foto"
-                className="w-full h-full object-cover rounded-lg"
-              />
+
+              alt="Nossa foto"
+              className="w-full h-full object-cover rounded-lg" src="/lovable-uploads/de8d5d3e-63b2-4dab-a76d-e661c3c2adc2.jpg" />
+            
             </div>
 
             {/* Romantic text */}
@@ -83,25 +83,25 @@ const Index = () => {
             {/* Spotify */}
             <div className="w-full max-w-md">
               <iframe
-                style={{ borderRadius: "12px" }}
-                src="https://open.spotify.com/embed/track/6zMXPo9fLkvGjyQ3PihLTQ?utm_source=generator"
-                width="100%"
-                height="352"
-                frameBorder="0"
-                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-                loading="lazy"
-                title="Spotify Player"
-              />
+              style={{ borderRadius: "12px" }}
+              src="https://open.spotify.com/embed/track/6zMXPo9fLkvGjyQ3PihLTQ?utm_source=generator"
+              width="100%"
+              height="352"
+              frameBorder="0"
+              allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+              loading="lazy"
+              title="Spotify Player" />
+            
             </div>
 
             {/* Audio button */}
             <button
-              className="btn-surprise text-lg"
-              onClick={() => {
-                const audio = new Audio("/audio-message.mp3");
-                audio.play().catch(() => alert("Adicione o arquivo de áudio em public/audio-message.mp3"));
-              }}
-            >
+            className="btn-surprise text-lg"
+            onClick={() => {
+              const audio = new Audio("/audio-message.mp3");
+              audio.play().catch(() => alert("Adicione o arquivo de áudio em public/audio-message.mp3"));
+            }}>
+            
               Ouvir minha mensagem 🎤
             </button>
 
@@ -110,10 +110,10 @@ const Index = () => {
 
             <p className="text-muted-foreground text-sm pb-8">feito com 💜 para você</p>
           </motion.div>
-        )}
+        }
       </AnimatePresence>
-    </div>
-  );
+    </div>);
+
 };
 
 export default Index;
