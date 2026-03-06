@@ -5,6 +5,7 @@ import FallingPetals from "@/components/FallingPetals";
 import WalkingCats from "@/components/WalkingCats";
 import Counter from "@/components/Counter";
 import SurpriseCard from "@/components/SurpriseCard";
+import AudioPlayer from "@/components/AudioPlayer";
 
 const Index = () => {
   const [opened, setOpened] = useState(false);
@@ -94,16 +95,8 @@ const Index = () => {
             
             </div>
 
-            {/* Audio button */}
-            <button
-            className="btn-surprise text-lg"
-            onClick={() => {
-              const audio = new Audio("/audio-message.ogg");
-              audio.play().catch(() => alert("Adicione o arquivo de áudio em public/audio-message.mp3"));
-            }}>
-            
-              Ouvir minha mensagem 🎤
-            </button>
+            {/* Audio player */}
+            <AudioPlayer />
 
             {/* Surprise */}
             <SurpriseCard />
