@@ -61,9 +61,15 @@ const SurpriseCard = () => {
                   animate={{ scale: 1 }}
                   transition={{ type: "spring", stiffness: 200 }}
                 >
-                  <h2 className="text-3xl font-display text-foreground mb-2">
+                  <h2 className="text-3xl font-display text-foreground mb-4">
                     Eu sabia que você diria sim ❤️
                   </h2>
+                  <button
+                    onClick={() => { setOpen(false); setAnswered(false); }}
+                    className="btn-surprise text-base"
+                  >
+                    Fechar 💜
+                  </button>
                 </motion.div>
               )}
             </motion.div>
