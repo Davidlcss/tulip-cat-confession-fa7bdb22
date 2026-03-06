@@ -98,7 +98,7 @@ const Index = () => {
             <button
             className="btn-surprise text-lg"
             onClick={() => {
-              const audio = new Audio("/audio-message.mp3");
+              const audio = new Audio("/audio-message.ogg");
               audio.play().catch(() => alert("Adicione o arquivo de áudio em public/audio-message.mp3"));
             }}>
             
